@@ -1,0 +1,5 @@
+*.exe
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
